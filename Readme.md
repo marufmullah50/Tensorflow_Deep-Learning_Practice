@@ -52,5 +52,49 @@ It focuses on building neural network models for **regression, classification, s
 
 ---
 
-## 📂 Suggested Folder Structure
+## 📂 Folder Structure
+deep_learning/
+├── ann_regression/
+├── ann_classification/
+├── cnn/
+├── rnn/
+├── transfer_learning/
+
+
+Each folder contains:
+- Jupyter notebooks
+- Dataset examples
+- Model training and evaluation code
+
+---
+
+## 🎯 Applications
+
+Deep learning models in this folder can be applied to:
+- Image recognition and classification  
+- Time-series prediction  
+- Regression modeling with complex nonlinear relationships  
+- Transfer learning for new datasets with small data  
+- Any problem requiring deep feature extraction
+
+---
+
+## 🚧 Status
+
+This folder is **actively maintained** and may be expanded with:
+- GANs (Generative Adversarial Networks)  
+- Attention-based models  
+- Advanced pre-trained transformers for non-NLP tasks  
+
+---
+
+## 👤 Author
+
+**Md. Maruf Mullah**  
+B.Sc. in Mechanical Engineering  
+Research Interests: Machine Learning, Deep Learning, Smart Manufacturing, Data-Driven Modeling  
+
+GitHub: https://github.com/marufmullah50  
+LinkedIn: https://www.linkedin.com/in/marufmullah50/
+
 
